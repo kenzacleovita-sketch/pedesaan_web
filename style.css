@@ -1,4 +1,14 @@
 
+:root {
+    --green: #496b43;
+    --dark-green: #29452e;
+    --sage: #e8eedc;
+    --yellow: #e8bb55;
+    --cream: #fbf8ed;
+    --white: #ffffff;
+    --text: #42483c;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -8,13 +18,13 @@
 
 body {
     font-family: Arial, sans-serif;
-    color: #333;
-    background: #fafbf6;
+    background: var(--cream);
+    color: var(--text);
 }
 
 /* NAVBAR */
 header {
-    background: #244d36;
+    background: var(--dark-green);
     padding: 20px 8%;
     color: white;
 }
@@ -26,6 +36,7 @@ nav {
 }
 
 nav h2 {
+    color: var(--yellow);
     font-size: 25px;
 }
 
@@ -42,14 +53,14 @@ nav a {
 }
 
 nav a:hover {
-    color: #c8df9b;
+    color: var(--yellow);
 }
 
 /* HERO */
 .hero {
-    height: 550px;
+    height: 570px;
     background:
-    linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+    linear-gradient(rgba(20,40,20,.45), rgba(20,40,20,.45)),
     url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600");
     background-size: cover;
     background-position: center;
@@ -60,12 +71,24 @@ nav a:hover {
 }
 
 .hero-content {
-    max-width: 600px;
+    max-width: 650px;
+}
+
+.tagline {
+    color: #b38a32;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero .tagline {
+    color: #f5d47e;
 }
 
 .hero h1 {
     font-size: 48px;
-    margin-bottom: 20px;
+    margin: 20px 0;
+    line-height: 1.2;
 }
 
 .hero p {
@@ -74,17 +97,21 @@ nav a:hover {
     margin-bottom: 30px;
 }
 
+/* BUTTON */
 .btn {
     display: inline-block;
-    background: #7c9d50;
-    color: white;
+    background: var(--yellow);
+    color: var(--dark-green);
     padding: 14px 25px;
     text-decoration: none;
     border-radius: 5px;
+    font-weight: bold;
+    transition: .3s;
 }
 
 .btn:hover {
-    background: #557536;
+    background: #f3cf78;
+    transform: translateY(-3px);
 }
 
 /* TENTANG */
@@ -98,8 +125,10 @@ nav a:hover {
 .tentang-img {
     width: 50%;
     height: 350px;
-    border-radius: 12px;
-    background: url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900") center/cover;
+    border-radius: 15px;
+    background:
+    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900")
+    center/cover;
 }
 
 .tentang-text {
@@ -107,9 +136,9 @@ nav a:hover {
 }
 
 .tentang-text h2 {
-    font-size: 32px;
-    color: #31583c;
-    margin-bottom: 20px;
+    font-size: 34px;
+    color: var(--green);
+    margin: 18px 0;
 }
 
 .tentang-text p {
@@ -119,26 +148,29 @@ nav a:hover {
 
 /* WISATA */
 .wisata {
-    padding: 80px 8%;
+    padding: 85px 8%;
     text-align: center;
-    background: #edf2e6;
+    background: var(--sage);
 }
 
 .wisata h2,
-.galeri h2 {
-    font-size: 32px;
-    color: #31583c;
+.galeri h2,
+.lokasi h2 {
+    font-size: 34px;
+    color: var(--dark-green);
+    margin-top: 15px;
 }
 
 .subjudul {
     margin: 15px 0 40px;
-    color: #666;
+    color: #777;
 }
 
 .wisata-container {
     display: flex;
     gap: 25px;
     justify-content: center;
+    margin-top: 40px;
 }
 
 .card {
@@ -147,7 +179,7 @@ nav a:hover {
     overflow: hidden;
     width: 33.3%;
     text-align: left;
-    box-shadow: 0 4px 15px rgba(0,0,0,.08);
+    box-shadow: 0 5px 18px rgba(0,0,0,.08);
     transition: .3s;
 }
 
@@ -157,24 +189,24 @@ nav a:hover {
 
 .card img {
     width: 100%;
-    height: 210px;
+    height: 220px;
     object-fit: cover;
 }
 
 .card h3 {
-    padding: 15px 18px 8px;
-    color: #31583c;
+    padding: 18px 18px 8px;
+    color: var(--green);
 }
 
 .card p {
-    padding: 0 18px 20px;
-    line-height: 1.6;
-    color: #666;
+    padding: 0 18px 22px;
+    line-height: 1.7;
+    color: #777;
 }
 
 /* GALERI */
 .galeri {
-    padding: 80px 8%;
+    padding: 85px 8%;
     text-align: center;
 }
 
@@ -182,7 +214,7 @@ nav a:hover {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 15px;
-    margin-top: 35px;
+    margin-top: 40px;
 }
 
 .galeri-container img {
@@ -190,54 +222,110 @@ nav a:hover {
     height: 220px;
     object-fit: cover;
     border-radius: 10px;
+    transition: .3s;
+}
+
+.galeri-container img:hover {
+    transform: scale(1.03);
+}
+
+/* LOKASI */
+.lokasi {
+    background: var(--sage);
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.lokasi p {
+    margin: 18px 0 30px;
+    line-height: 1.7;
+}
+
+.map-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
 }
 
 /* KONTAK */
 .kontak {
-    background: #31583c;
+    background: var(--dark-green);
     color: white;
     text-align: center;
-    padding: 75px 20px;
+    padding: 85px 10%;
+}
+
+.kontak .tagline {
+    color: var(--yellow);
 }
 
 .kontak h2 {
-    font-size: 32px;
-    margin-bottom: 15px;
+    font-size: 34px;
+    margin: 20px 0;
 }
 
 .kontak p {
-    margin-bottom: 25px;
-    line-height: 1.7;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* WHATSAPP */
+.wa-btn {
+    display: inline-block;
+    background: #e5bb5e;
+    color: #29452e;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.wa-btn:hover {
+    background: #f6d88e;
+    transform: scale(1.05);
 }
 
 /* FOOTER */
 footer {
-    background: #1b3526;
+    background: #1e3423;
     color: white;
     text-align: center;
-    padding: 30px;
+    padding: 35px 15px;
     line-height: 2;
+}
+
+footer h2 {
+    color: var(--yellow);
+    margin-bottom: 10px;
 }
 
 /* RESPONSIVE HP */
 @media (max-width: 768px) {
+
     nav {
         flex-direction: column;
-        gap: 18px;
+        gap: 20px;
     }
 
     nav ul {
-        gap: 12px;
+        gap: 13px;
         flex-wrap: wrap;
         justify-content: center;
     }
 
+    nav a {
+        font-size: 12px;
+    }
+
     .hero {
-        height: 450px;
+        height: 480px;
     }
 
     .hero h1 {
-        font-size: 34px;
+        font-size: 35px;
     }
 
     .tentang {
@@ -246,6 +334,7 @@ footer {
 
     .tentang-img {
         width: 100%;
+        height: 270px;
     }
 
     .wisata-container {
@@ -258,5 +347,17 @@ footer {
 
     .galeri-container {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeri-container img {
+        height: 160px;
+    }
+
+    .lokasi {
+        padding: 65px 5%;
+    }
+
+    .map-container iframe {
+        height: 280px;
     }
 }
