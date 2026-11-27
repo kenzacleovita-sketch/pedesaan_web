@@ -61,7 +61,7 @@ nav a:hover {
     height: 570px;
     background:
     linear-gradient(rgba(20,40,20,.45), rgba(20,40,20,.45)),
-    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600");
+    url("ac6c0cd2a9d3c7ef9a7ae14729a1ce29.jpg?w=1600");
     background-size: cover;
     background-position: center;
     display: flex;
@@ -127,7 +127,7 @@ nav a:hover {
     height: 350px;
     border-radius: 15px;
     background:
-    url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900")
+    url("https://c51acdc2baa066ea1fa763a392aa7f06.jpg?w=900")
     center/cover;
 }
 
