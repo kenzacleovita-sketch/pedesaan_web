@@ -1,0 +1,262 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: #fafbf6;
+}
+
+/* NAVBAR */
+header {
+    background: #244d36;
+    padding: 20px 8%;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c8df9b;
+}
+
+/* HERO */
+.hero {
+    height: 550px;
+    background:
+    linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,.4)),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #7c9d50;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #557536;
+}
+
+/* TENTANG */
+.tentang {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 90px 8%;
+}
+
+.tentang-img {
+    width: 50%;
+    height: 350px;
+    border-radius: 12px;
+    background: url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=900") center/cover;
+}
+
+.tentang-text {
+    flex: 1;
+}
+
+.tentang-text h2 {
+    font-size: 32px;
+    color: #31583c;
+    margin-bottom: 20px;
+}
+
+.tentang-text p {
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+/* WISATA */
+.wisata {
+    padding: 80px 8%;
+    text-align: center;
+    background: #edf2e6;
+}
+
+.wisata h2,
+.galeri h2 {
+    font-size: 32px;
+    color: #31583c;
+}
+
+.subjudul {
+    margin: 15px 0 40px;
+    color: #666;
+}
+
+.wisata-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 33.3%;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 15px 18px 8px;
+    color: #31583c;
+}
+
+.card p {
+    padding: 0 18px 20px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* GALERI */
+.galeri {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.galeri-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.galeri-container img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* KONTAK */
+.kontak {
+    background: #31583c;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.kontak h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.kontak p {
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+    background: #1b3526;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .tentang {
+        flex-direction: column;
+    }
+
+    .tentang-img {
+        width: 100%;
+    }
+
+    .wisata-container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .galeri-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
