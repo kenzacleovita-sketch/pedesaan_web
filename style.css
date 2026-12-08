@@ -57,22 +57,6 @@ nav a:hover {
 }
 
 /* HERO */
-.hero {
-    height: 570px;
-    background:
-    linear-gradient(rgba(20,40,20,.45), rgba(20,40,20,.45)),
-    url("ac6c0cd2a9d3c7ef9a7ae14729a1ce29.jpg?w=1600");
-    background-size: cover;
-    background-position: center;
-    display: flex;
-    align-items: center;
-    padding: 8%;
-    color: white;
-}
-
-.hero-content {
-    max-width: 650px;
-}
 
 .tagline {
     color: #b38a32;
